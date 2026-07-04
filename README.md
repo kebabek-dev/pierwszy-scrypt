@@ -1,1 +1,1 @@
-# pierwszy-scrypt
+# Ogłoszenia plugin mc
